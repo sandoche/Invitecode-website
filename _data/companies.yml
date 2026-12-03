@@ -24,6 +24,7 @@ all:
   - joinsecret
   - hetzner
   - digitalocean
+  - taskade
 
 airbnb:
   name: Airbnb
@@ -193,6 +194,13 @@ digitalocean:
   guide: Create an account using the referral link and get $100 in credit over 60 days
   link: /digitalocean/
   icon: digitalocean.svg
+taskade:
+  name: Taskade
+  title: 30% off the first year with code CYBER
+  color: "#ff2d60"
+  guide: Open https://www.taskade.com/pricing, pick a yearly plan, and type CYBER on the payment page. New subscribers only. Yearly plans qualify. Ends December 31, 2026.
+  link: /taskade/
+  icon: taskade.svg
 monese:
   name: Monese
   title: Get 20 € by registering and using your card
