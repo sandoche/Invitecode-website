@@ -3,6 +3,7 @@ all:
   - farbod
   - drakmail
   - marianocordoba
+  - taskadeofficial
 
 sandoche:
   url:
@@ -110,3 +111,11 @@ marianocordoba:
     digitalocean: 61daf8c06490
   companies:
     - digitalocean
+
+taskadeofficial:
+  url:
+    taskade: https://www.taskade.com/pricing
+  codes:
+    taskade: CYBER
+  companies:
+    - taskade
